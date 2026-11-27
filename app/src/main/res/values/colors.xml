@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal">#00695C</color>
+    <color name="teal_light">#B2DFDB</color>
+    <color name="navy">#14213D</color>
+    <color name="background">#F5F8F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_secondary">#46525C</color>
+    <color name="danger">#B3261E</color>
+    <color name="white">#FFFFFF</color>
+</resources>
